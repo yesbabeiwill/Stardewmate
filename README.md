@@ -6,7 +6,7 @@
 
 ## 下载与安装
 
-**[下载正式版 v1.1.8](https://github.com/yesbabeiwill/Stardewmate/releases/download/v1.1.8/Stardewmate-1.1.8.zip)** · [查看最新发布](https://github.com/yesbabeiwill/Stardewmate/releases/latest)
+**[下载正式版 v1.1.9](https://github.com/yesbabeiwill/Stardewmate/releases/download/v1.1.9/Stardewmate-1.1.9.zip)** · [查看最新发布](https://github.com/yesbabeiwill/Stardewmate/releases/latest)
 
 1. 适用于 **Windows PC、星露谷物语 1.6 单人游戏**，先安装 **[SMAPI 4.5.2 或更新版本](https://www.nexusmods.com/stardewvalley/mods/2400)**。
 2. 退出游戏，将下载包内的 `Stardewmate` 文件夹放入游戏的 `Mods` 目录。
